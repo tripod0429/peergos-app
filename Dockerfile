@@ -19,8 +19,8 @@ RUN apt-get update && \
     java -version
 
 # The release's git tag, with its "v": Renovate looks the checksum up by tag
-ARG PEERGOS_TAG=v1.43.0
-ARG PEERGOS_SHA256=9f322a277fe88ef021e4e275367489a998ab2f47d7036a3b7b3cfbc913dd0700
+ARG PEERGOS_TAG=v1.44.0
+ARG PEERGOS_SHA256=8ea012a5bf22d5d5b4cfa31aa28280d3a3c5b6190703fe3bde2d8cf1ea3dc621
 
 # The native libraries are extracted at build time so Peergos never has to
 # write them to a temp dir at runtime (same approach as upstream's Containerfile).
