@@ -46,3 +46,13 @@
 * Read-only support for post-quantum writers, a hybrid of Ed25519 and ML-DSA. Upstream plans full support in the next release
 * Syncing remote files over 5 GiB works, and the upload rate limiter uses the current quota
 * Fixes for mirroring on servers without S3 storage, the Markdown viewer and WebAuthn
+
+[1.6.0]
+* Update Peergos to 1.44.0 ([release notes](https://github.com/Peergos/web-ui/releases/tag/v1.44.0))
+* Deleting a secret link, removing an item from it, changing its password or letting it expire now revokes access, by rotating the keys behind it
+* Much faster moves, and moving or renaming an item with a secret link or share inside it works in the browser
+* Apps ask before replacing a file of the same name, and no longer save over a version that changed in the meantime
+* Uploads into a large folder are faster, and a file the browser can't read is skipped with a message instead of stalling the whole upload
+* Garbage collection, which runs before each backup, is faster when it has a lot to delete
+* Better rate limiting for two-factor (TOTP) codes
+* Built on cloudron/base 6.0.1
