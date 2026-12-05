@@ -56,3 +56,11 @@
 * Garbage collection, which runs before each backup, is faster when it has a lot to delete
 * Better rate limiting for two-factor (TOTP) codes
 * Built on cloudron/base 6.0.1
+
+[1.7.0]
+* Update Peergos to 1.45.0 ([release notes](https://github.com/Peergos/web-ui/releases/tag/v1.45.0))
+* Read-only support for post-quantum identities, using SLH-DSA (SLH-DSA-SHA2-128f). Once a later release turns them on, existing accounts move to them when they log in
+* Many API requests are now signed S3 V4-style, with a key the account's identity has authorised in advance
+* Faster sign-up, and large batches of changes are committed in parallel
+* Folder sync makes fewer spurious conflict copies when a file is edited during an upload or download
+* Fixes for moving very large folders between writing spaces, and for the orientation of some thumbnails

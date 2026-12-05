@@ -6,8 +6,8 @@
   "description": "file://DESCRIPTION.md",
   "postInstallMessage": "file://POSTINSTALL.md",
   "changelog": "file://CHANGELOG",
-  "version": "1.6.0",
-  "upstreamVersion": "1.44.0",
+  "version": "1.7.0",
+  "upstreamVersion": "1.45.0",
   "website": "https://peergos.org",
   "upstreamLicense": {
     "name": "AGPL-3.0",
